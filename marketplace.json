@@ -1,0 +1,18 @@
+{
+  "name": "spec",
+  "version": "1.0.0",
+  "description": "Structured specification discovery using the Interview Method. Turns vague requirements into clear, buildable scope.",
+  "author": "SigvardsK",
+  "license": "MIT",
+  "skills": [
+    {
+      "name": "spec",
+      "path": ".claude/skills/spec/SKILL.md",
+      "description": "Run /spec before implementation to discover scope, edge cases, and acceptance criteria"
+    }
+  ],
+  "source": {
+    "type": "github",
+    "repo": "SigvardsK/claude-code-spec"
+  }
+}
